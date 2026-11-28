@@ -1565,8 +1565,20 @@ function handleAuth(e) {
     }
     
     // =========================================================================
-    // 6. STAFF PORTAL LOGIC & LEAVE VALIDATION
+    // 6. STAFF PORTAL LOGIC & LEAVE VALIDATION & DATE FORMAT
     // =========================================================================
+    function formatDateSG(val) {
+      if (!val) return '';
+      const d = new Date(String(val).includes('T') ? val : val + 'T00:00:00+08:00');
+      if (isNaN(d.getTime())) return String(val);
+      return d.toLocaleDateString('en-SG', {
+        timeZone: 'Asia/Singapore',
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric'
+      });
+    }
+    
     function renderStaffPortal() {
       if (!currentUser) return;
       currentUser = appState.staff.find(s => s.id === currentUser.id) || currentUser;
