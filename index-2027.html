@@ -188,6 +188,96 @@ faq_schema:
   }
 
 /* Stops here */
+
+  #intermediate-care.ahh-ic {
+    background: #2c4964;
+    color: #fff;
+    padding: 72px 0;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-eyebrow {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9ed4ee;
+    margin: 0 0 10px;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-title {
+    color: #fff;
+    font-size: clamp(2rem, 3.8vw, 2.85rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 18px;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-lead {
+    color: #dcebf4;
+    font-size: 1.08rem;
+    line-height: 1.65;
+    margin: 0 0 28px;
+    max-width: 52ch;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 8px;
+    background: #43a7d5;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #43a7d5;
+    transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-btn:hover,
+  #intermediate-care.ahh-ic .ahh-ic-btn:focus-visible {
+    background: #5bb7e0;
+    border-color: #5bb7e0;
+    transform: translateY(-1px);
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-row {
+    background: #f4fafd;
+    color: #475569;
+    border: 1px solid #d6e9f5;
+    border-left: 4px solid #43a7d5;
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16);
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-row h3 {
+    color: #1e3a52;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+
+  #intermediate-care.ahh-ic .ahh-ic-row p {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  @media (min-width: 992px) {
+    #intermediate-care.ahh-ic {
+      padding: 88px 0;
+    }
+  }
+
+  /* Stop here part 2 */
   
   @font-face {
     font-family: 'Font Awesome 6 Free';
@@ -436,91 +526,35 @@ faq_schema:
 </section>
 
 
-
-<section class="triage-section py-5">
+<section id="intermediate-care" class="ahh-ic">
   <div class="container">
-    
-    <div class="text-center mb-5">
-      <h2 class="fw-bold" style="color: #2c4964;">Choose the care you need</h2>
-      <p class="text-muted">From urgent heart assessment to long-term metabolic care, choose the pathway that best fits your needs.</p>
-    </div>
-
-    <div class="row g-4 justify-content-center">
-
-      <div class="col-md-6 col-lg-5">
-        <div class="triage-card urgent-border h-100 d-flex flex-column">
-          <span class="triage-badge urgent-badge">Diagnostics</span>
-          <h4 class="fw-bold mb-3">Heart & Cardiac Assessment</h4>
-          <p class="small text-muted mb-4">For chest discomfort, palpitations, breathlessness or concerns about your heart. Doctor-led assessment with ECG, Holter monitoring and selected rapid cardiac testing.</p>
-        <div class="mt-auto">
-          <p class="small mb-3 fw-bold" style="color: #ff4f81;">
-            <i class="fa-solid fa-bolt-lightning me-1"></i> Selected cardiac markers available with results in as little as 15 minutes.
-          </p>
-          
-         <!-- <ul class="list-unstyled small mb-auto mt-2">
-            <li class="mb-2"><i class="fa-solid fa-vial me-2" style="color:#ff4f81;"></i><strong>In-Clinic Rapid Diagnostics:</strong> Same-day cardiac markers.</li>
-            <li class="mb-2"><i class="fa-solid fa-vial me-2" style="color:#ff4f81;"></i><strong>Cardiac Screening Packs:</strong> Comprehensive heart assessment.</li>
-            <li class="mb-2"><i class="fa-solid fa-heart-pulse me-2" style="color:#ff4f81;"></i><strong>Heart Monitoring:</strong> ECG & Holter monitoring.</li>
-            <li class="mb-2"><i class="fa-solid fa-file-waveform me-2" style="color:#ff4f81;"></i><strong>Priority Imaging:</strong> Ultrasound, CT, and MRI scans.</li>
-          </ul> -->
-          
-          <a href="https://clinic.platomedical.com/book/YWhlYWxpbmdoZWFydG1lZGljYWw=/0ab2a431ed254ecbbc343acdaa767789/pV3lgn2" target="_blank" rel="noreferrer noopener" class="btn btn-urgent w-100 py-2 fw-bold">Book Heart Assessment</a>
-        </div>
+    <div class="row align-items-start g-5 ahh-ic-wrap">
+      <div class="col-lg-6">
+        <p class="ahh-ic-eyebrow">Care Level</p>
+        <h2 class="ahh-ic-title">Intermediate care is what we do</h2>
+        <p class="ahh-ic-lead">
+          For concerns that need further assessment and follow-up. GP clinics handle everyday illness, and hospital specialists provide specialised treatment.
+        </p>
+        <a class="ahh-ic-btn" href="/booking">Book Appointment</a>
       </div>
-    </div>
 
-      <div class="col-md-6 col-lg-5">
-        <div class="triage-card mgmt-border h-100 d-flex flex-column">
-          <span class="triage-badge mgmt-badge">Management</span>
-          <h4 class="fw-bold mb-3">Chronic & Metabolic Management</h4>
-          <p class="small text-muted mb-4">Long-term doctor-led management of blood pressure, cholesterol, diabetes and other chronic or metabolic conditions, with continuity of care.</p>
-         <div class="mt-auto">
-             <p class="small mb-3 fw-bold" style="color: #43a7d5;">
-               <i class="fa-solid fa-handshake-angle me-1"></i> CHAS & MediSave support available for eligible conditions.
-            </p>
-          
-          <!-- <ul class="list-unstyled small mb-auto mt-2">
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#43a7d5;"></i><strong>Heart & Vascular:</strong> Hypertension, Cholesterol, Heart Failure, Diabetes, etc.</li>
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#43a7d5;"></i><strong>Chronic Conditions:</strong> Asthma, Gout, Chronic Kidney Disease, Osteoporosis, etc.</li>
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#43a7d5;"></i><strong>Hormonal & Metabolic:</strong> Menopause, Low Testosterone, Fatigue, Thyroid, Obesity, etc.</li>
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#43a7d5;"></i><strong>Recovery Care:</strong> Post-Surgical Op, Post-Hospital Recovery, Wound Management, etc.</li>
-          </ul> -->
-          
-          <a href="https://clinic.platomedical.com/book/YWhlYWxpbmdoZWFydG1lZGljYWw=/0ab2a431ed254ecbbc343acdaa767789/U5ROxt9" target="_blank" rel="noreferrer noopener" class="btn btn-mgmt w-100 py-2 fw-bold">Book Medical Consultation</a>
-        </div>
-      </div>
-    </div>
-
-      <div class="col-md-6 col-lg-5">
-        <div class="triage-card routine-border h-100 d-flex flex-column">
-          <span class="triage-badge routine-badge">Wellness</span>
-          <h4 class="fw-bold mb-3">Longevity & Health Audit</h4>
-          <p class="small text-muted mb-4">A deeper look at your cardiovascular and metabolic health, designed to identify risk early and give you a clearer picture of your long-term health.</p>
-          <div class="mt-auto">
-          <p class="small mb-3 fw-bold" style="color: #1b9d4b;">
-            <i class="fa-solid fa-file-invoice me-1"></i> Cardio-metabolic screening • Vaccinations • Statutory medical checkups
-          </p>
-          
-         <!-- <ul class="list-unstyled small mb-auto mt-2">
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#25d366;"></i><strong>Health Screening:</strong> Heart and Comprehensive Screening.</li>
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#25d366;"></i><strong>Routine Medical Check-up:</strong> MOM, ICA, LTA, Student.</li>
-            <li class="mb-2"><i class="fa-solid fa-check me-2" style="color:#25d366;"></i><strong>Vaccinations:</strong> Immunisation for Adult and Children (above 2 years old).</li>
-          </ul> -->
-          
-          <a href="/booking-tree" class="btn btn-routine w-100 py-2 fw-bold">Explore Health Audits</a>
-        </div>
-      </div>
-    </div>
-
-      <div class="col-md-6 col-lg-5">
-        <div class="triage-card urgent-acute-border h-100 d-flex flex-column">
-          <span class="triage-badge urgent-acute-badge">General</span>
-          <h4 class="fw-bold mb-3">Everyday Medical Care</h4>
-          <p class="small text-muted mb-4">Cough, flu, fever and other common acute illnesses. Prompt medical attention for your everyday healthcare needs.</p>
-          <div class="mt-auto">
-             <p class="small mb-3 fw-bold" style="color: #2c4964;"><i class="fa-solid fa-address-card me-1"></i> CHAS acute subsidies available for eligible services.</p>
-      
-            <a href="https://clinic.platomedical.com/book/YWhlYWxpbmdoZWFydG1lZGljYWw=/0ab2a431ed254ecbbc343acdaa767789/VSYAIdE" target="_blank" rel="noreferrer noopener" class="btn btn-urgent-acute w-100 py-2 fw-bold">Book General Consultation</a>
+      <div class="col-lg-6">
+        <div class="ahh-ic-list">
+          <div class="ahh-ic-row">
+            <h3>More time</h3>
+            <p>To go through your history and concerns.</p>
+          </div>
+          <div class="ahh-ic-row">
+            <h3>Targeted tests</h3>
+            <p>ECG, Holter and selected cardiac markers.</p>
+          </div>
+          <div class="ahh-ic-row">
+            <h3>Continuing follow-up</h3>
+            <p>For long-term conditions.</p>
+          </div>
+          <div class="ahh-ic-row">
+            <h3>The right next step</h3>
+            <p>Referral to a specialist or hospital when needed.</p>
           </div>
         </div>
       </div>
